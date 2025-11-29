@@ -40,7 +40,7 @@ const tabs = [
       'https://images.unsplash.com/photo-1693581176773-a5f2362209e6?q=80&w=1200&auto=format',
   },
 ];
-function index() {
+export function TabsSection() {
   return (
     <>
       <div className="h-full w-full">
@@ -85,4 +85,4 @@ function index() {
   );
 }
 
-export default index;
+export default TabsSection;

@@ -1,9 +1,16 @@
+"use client";
 import { Badge, Section } from 'lucide-react';
-
+import { useEffect, useState } from 'react';
 import { CTA } from './cta';
 import { homeContent } from './data/home';
 
 export function HighlightCourses() {
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+  if (!mounted) return null;
+
   return (
     <Section className="bg-primary text-primary-foreground">
       <div className="flex flex-wrap items-center justify-between gap-3">
