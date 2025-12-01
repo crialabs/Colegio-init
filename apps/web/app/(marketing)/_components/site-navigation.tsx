@@ -37,12 +37,13 @@ const links: Record<
     path: string;
   }
 > = {
-  /*
-    FAQ: {
-      label: 'marketing:faq',
-      path: '/faq',
-    },
-     */
+  Home: { label: 'Home', path: '/' },
+  Sobre: { label: 'Sobre', path: '/sobre' },
+  Cursos: { label: 'Cursos', path: '/cursos' },
+  Admissao: { label: 'Admissão', path: '/admissao' },
+  Carreira: { label: 'Carreira', path: '/carreira' },
+  Blog: { label: 'Blog', path: '/blog' },
+  Contato: { label: 'Contato', path: '/contato' },
 };
 
 export function SiteNavigation() {

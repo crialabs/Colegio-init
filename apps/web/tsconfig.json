@@ -7,7 +7,8 @@
       "~/config/*": ["./config/*"],
       "~/components/*": ["./components/*"],
       "~/lib/*": ["./lib/*"],
-      "~/hooks/*": ["./hooks/*"]
+      "~/hooks/*": ["./hooks/*"],
+      "~/http": ["./http"]
     },
     "plugins": [
       {

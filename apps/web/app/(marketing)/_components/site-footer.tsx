@@ -6,50 +6,47 @@ import appConfig from '~/config/app.config';
 
 export function SiteFooter() {
   return (
-    <Footer
-      logo={<AppLogo className="w-[85px] md:w-[95px]" />}
-      description={<Trans i18nKey="marketing:footerDescription" />}
-      copyright={
-        <Trans
-          i18nKey="marketing:copyright"
-          values={{
-            product: appConfig.name,
-            year: new Date().getFullYear(),
-          }}
-        />
-      }
-      sections={[
-        {
-          heading: 'Get Started',
-          links: [
-            {
-              href: '/auth/sign-in',
-              label: <Trans i18nKey="auth:signIn" />,
-            },
-            {
-              href: '/auth/sign-up',
-              label: <Trans i18nKey="auth:signUp" />,
-            },
-          ],
-        },
-        {
-          heading: <Trans i18nKey="marketing:legal" />,
-          links: [
-            {
-              href: '/terms-of-service',
-              label: <Trans i18nKey="marketing:termsOfService" />,
-            },
-            {
-              href: '/privacy-policy',
-              label: <Trans i18nKey="marketing:privacyPolicy" />,
-            },
-            {
-              href: '/cookie-policy',
-              label: <Trans i18nKey="marketing:cookiePolicy" />,
-            },
-          ],
-        },
-      ]}
-    />
+      <Footer
+        logo={<AppLogo className="w-[85px] md:w-[95px]" />}
+        description={<Trans i18nKey="marketing:footerDescription" />}
+        copyright={
+          <Trans
+            i18nKey="marketing:copyright"
+            values={{
+              product: appConfig.name,
+              year: new Date().getFullYear(),
+            }}
+          />
+        }
+        sections={[
+          {
+            heading: 'Institucional',
+            links: [
+              { label: 'Sobre', href: '/sobre' },
+              { label: 'História', href: '/sobre/historia' },
+              { label: 'Equipe', href: '/sobre/equipe' },
+              { label: 'Missão & Visão', href: '/sobre/missao-visao' },
+            ],
+          },
+          {
+            heading: 'Cursos',
+            links: [
+              { label: 'Ver Todos', href: '/cursos' },
+              { label: 'Ensino Médio', href: '/cursos/ensino-medio' },
+              { label: 'Cursos Técnicos', href: '/cursos/tecnico' },
+              { label: 'Graduação', href: '/cursos/graduacao' },
+            ],
+          },
+          {
+            heading: 'Admissão',
+            links: [
+              { label: 'Como Ingressar', href: '/admissao/processo-seletivo' },
+              { label: 'Inscrição', href: '/admissao/inscricao' },
+              { label: 'Bolsas', href: '/admissao/bolsas' },
+              { label: 'FAQ', href: '/admissao/faq' },
+            ],
+          },
+        ]}
+      />
   );
 }

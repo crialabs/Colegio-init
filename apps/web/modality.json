@@ -1,0 +1,51 @@
+{
+    "modalities": {
+    "data": [
+        {
+            "id": 3,
+            "attributes": {
+                "modalidade": "TOTAL EAD",
+                "createdAt": "2023-08-14T21:35:42.519Z",
+                "updatedAt": "2023-08-14T21:35:44.970Z",
+                "publishedAt": "2023-08-14T21:35:44.963Z"
+            }
+        },
+        {
+            "id": 1,
+            "attributes": {
+                "modalidade": "PRESENCIAL",
+                "createdAt": "2023-06-14T15:36:21.482Z",
+                "updatedAt": "2023-06-14T15:36:23.226Z",
+                "publishedAt": "2023-06-14T15:36:23.223Z"
+            }
+        },
+        {
+            "id": 2,
+            "attributes": {
+                "modalidade": "SEMIPRESENCIAL",
+                "createdAt": "2023-08-14T21:33:47.165Z",
+                "updatedAt": "2023-08-14T21:34:25.786Z",
+                "publishedAt": "2023-08-14T21:33:49.835Z"
+            }
+        },
+        {
+            "id": 5,
+            "attributes": {
+                "modalidade": "AO VIVO",
+                "createdAt": "2023-08-14T21:36:11.247Z",
+                "updatedAt": "2023-08-14T21:36:13.144Z",
+                "publishedAt": "2023-08-14T21:36:13.138Z"
+            }
+        },
+        {
+            "id": 4,
+            "attributes": {
+                "modalidade": "FLEX",
+                "createdAt": "2023-08-14T21:35:49.811Z",
+                "updatedAt": "2023-08-14T21:35:51.800Z",
+                "publishedAt": "2023-08-14T21:35:51.792Z"
+            }
+        }
+    ]
+}
+}

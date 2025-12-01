@@ -36,7 +36,12 @@
   "pnpm": {
     "overrides": {
       "react-is": "19.0.0"
-    }
+    },
+    "onlyBuiltDependencies": [
+      "@tailwindcss/oxide",
+      "esbuild",
+      "supabase"
+    ]
   },
   "devDependencies": {
     "@manypkg/cli": "^0.25.1",

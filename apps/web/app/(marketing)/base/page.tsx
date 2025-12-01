@@ -6,6 +6,7 @@ import { Metrics } from "../_components/home/metrics";
 import { NewsSection } from "../_components/home/news";
 import { Opportunities } from "../_components/home/opportunities";
 import { WhyUs } from "../_components/home/why-us";
+import AreasFormacao from "../_components/home/areas";
 
 export default function HomePage() {
     return (
@@ -15,6 +16,7 @@ export default function HomePage() {
                 <Opportunities />
                 <HighlightCourses />
                 <WhyUs />
+                <AreasFormacao />
                 <AdmissionMethods />
                 <NewsSection />
                 <Financing />
@@ -23,4 +25,3 @@ export default function HomePage() {
         </div>
     )
   }
-  
