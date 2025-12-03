@@ -135,7 +135,7 @@ export default function CursosPage() {
           {cursosFiltrados.length > 0 ? (
             <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
               {cursosFiltrados.map((curso) => (
-                <Link key={curso.id} href={`/cursos/${curso.slug}`}>
+                <Link key={curso.id} href={`/courses/${curso.slug}`}>
                   <Card className="h-full overflow-hidden hover:shadow-lg transition-shadow cursor-pointer">
                     <div className="relative h-40 bg-muted" />
 

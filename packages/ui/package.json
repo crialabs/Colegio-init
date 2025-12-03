@@ -64,7 +64,7 @@
     "tailwindcss": "4.1.14",
     "tailwindcss-animate": "^1.0.7",
     "typescript": "^5.9.3",
-    "zod": "^3.25.76"
+    "zod": "^3.25.32"
   },
   "prettier": "@kit/prettier-config",
   "exports": {

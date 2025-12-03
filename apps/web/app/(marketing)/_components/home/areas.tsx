@@ -1,6 +1,7 @@
 'use client'
 
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@kit/ui/tabs"
+import Link from "next/link"
 
 
 
@@ -90,12 +91,12 @@ export default function AreasFormacao() {
                       {curso.titulo}
                     </h3>
                     <p className="text-charcoal-600 mb-4">{curso.descricao}</p>
-                    <a
+                    <Link
                       href="#"
                       className="text-primary-500 font-semibold hover:text-primary-600"
                     >
                       Saiba mais →
-                    </a>
+                    </Link>
                   </div>
                 ))}
               </div>

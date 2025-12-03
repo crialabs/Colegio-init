@@ -171,6 +171,7 @@ export function Hero() {
                 <button
                   key={idx}
                   onClick={() => api?.scrollTo(idx)}
+                  type="button"
                   className={`h-2 w-2 rounded-full transition-all ${
                     idx === selectedIndex ? 'w-8 bg-white' : 'bg-white/50'
                   }`}
