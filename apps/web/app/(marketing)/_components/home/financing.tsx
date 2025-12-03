@@ -1,8 +1,16 @@
+"use client";
 import { Section } from "lucide-react"
 import { homeContent } from "./data/home"
 import { CTA } from "./cta"
+import { useState, useEffect } from "react";
 
 export function Financing() {
+    const [mounted, setMounted] = useState(false);
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+  if (!mounted) return null;
+
   const c = homeContent.financing
   return (
     <Section className="bg-background">

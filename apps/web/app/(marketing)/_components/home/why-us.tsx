@@ -1,9 +1,18 @@
+"use client";
 import Image from "next/image"
 
 import { Play, Section } from "lucide-react"
+
 import { homeContent } from "./data/home"
+import { useEffect, useState } from "react";
 
 export function WhyUs() {
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+  if (!mounted) return null;
+
   const c = homeContent.whyUs
   return (
     <Section className="bg-background">

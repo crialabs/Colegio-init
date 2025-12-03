@@ -1,10 +1,19 @@
+"use client";
 
 import { ChevronRight, Section } from "lucide-react";
 import Link from "next/link";
 import { CTA } from "./cta";
 import { homeContent } from "./data/home";
 
+import { useEffect, useState } from "react";
+
 export function AdmissionMethods() {
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+  if (!mounted) return null;
+
   const c = homeContent.admissions;
   return (
     <Section className="bg-[#0f3b87] text-white">

@@ -1,3 +1,4 @@
+"use client";
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -6,8 +7,15 @@ import { Section } from 'lucide-react';
 import { cn } from '@kit/ui/utils';
 
 import { homeContent } from './data/home';
+import { useState, useEffect } from 'react';
 
 export function NewsSection() {
+    const [mounted, setMounted] = useState(false);
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+  if (!mounted) return null;
+
   const c = homeContent.news;
 
   return (

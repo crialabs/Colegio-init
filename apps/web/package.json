@@ -5,6 +5,7 @@
   "sideEffects": false,
   "type": "module",
   "scripts": {
+    "openapi-ts": "openapi-ts",
     "analyze": "ANALYZE=true pnpm run build",
     "build": "pnpm with-env next build",
     "build:test": "NODE_ENV=test pnpm with-env:test next build",
@@ -62,6 +63,8 @@
     "zod": "^3.25.32"
   },
   "devDependencies": {
+    "@faker-js/faker": "^10.1.0",
+    "@hey-api/openapi-ts": "0.88.0",
     "@kit/eslint-config": "workspace:*",
     "@kit/prettier-config": "workspace:*",
     "@kit/tsconfig": "workspace:*",

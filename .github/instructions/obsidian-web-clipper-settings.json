@@ -1,0 +1,1181 @@
+{
+  "general_settings": {
+    "betaFeatures": false,
+    "legacyMode": false,
+    "openBehavior": "popup",
+    "saveBehavior": "addToObsidian",
+    "showMoreActionsButton": false,
+    "silentOpen": true
+  },
+  "highlighter_settings": {
+    "alwaysShowHighlights": true,
+    "highlightBehavior": "highlight-inline",
+    "highlighterEnabled": true
+  },
+  "interpreter_settings": {
+    "defaultPromptContext": "",
+    "interpreterAutoRun": true,
+    "interpreterEnabled": true,
+    "interpreterModel": "1741713588839",
+    "models": [
+      {
+        "enabled": true,
+        "id": "1741713535279",
+        "name": "DeepSeek Chat",
+        "providerId": "1741713335938",
+        "providerModelId": "deepseek-chat"
+      },
+      {
+        "enabled": true,
+        "id": "1741713588839",
+        "name": "deepseek-reasoner",
+        "providerId": "1741713335938",
+        "providerModelId": "deepseek-reasoner"
+      },
+      {
+        "enabled": true,
+        "id": "1741713611771",
+        "name": "Modelo_embbeiding",
+        "providerId": "1741713372361",
+        "providerModelId": "joseportilla30/Modelo_embbeiding"
+      },
+      {
+        "enabled": true,
+        "id": "1741714082182",
+        "name": "nirusanan/Qwen2.5-1.5B-NextJs-code",
+        "providerId": "1741713372361",
+        "providerModelId": "nirusanan/Qwen2.5-1.5B-NextJs-code"
+      },
+      {
+        "enabled": true,
+        "id": "1741786152148",
+        "name": "DeepSeek Chat (copy)",
+        "providerId": "1741713335938",
+        "providerModelId": "deepseek-chat"
+      },
+      {
+        "enabled": true,
+        "id": "1748481691003",
+        "name": "Gemini 2.0 Flash",
+        "providerId": "1741713277042",
+        "providerModelId": "gemini-2.0-flash"
+      },
+      {
+        "enabled": true,
+        "id": "1748481708521",
+        "name": "Gemini 2.0 Flash (copy)",
+        "providerId": "1741713277042",
+        "providerModelId": "gemini-2.0-flash"
+      }
+    ],
+    "providers": [
+      {
+        "apiKey": "AIzaSyAXaGvwzSLADk75mpZxjuME2LFA9HDlUMc",
+        "apiKeyRequired": true,
+        "baseUrl": "https://generativelanguage.googleapis.com/v1beta/chat/completions",
+        "id": "1741713277042",
+        "name": "Google Gemini"
+      },
+      {
+        "apiKey": "sk-8138eac035e64978b263248017d10bce",
+        "baseUrl": "https://api.deepseek.com/v1/chat/completions",
+        "id": "1741713335938",
+        "name": "DeepSeek"
+      },
+      {
+        "apiKey": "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",
+        "baseUrl": "https://api.openai.com/v1/chat/completions",
+        "id": "1741713355368",
+        "name": "OpenAI"
+      },
+      {
+        "apiKey": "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",
+        "baseUrl": "https://api-inference.huggingface.co/models/{model-id}/chat/completions",
+        "id": "1741713372361",
+        "name": "Hugging Face"
+      }
+    ]
+  },
+  "migrationVersion": 1,
+  "property_types": [
+    {
+      "defaultValue": "{{title}}",
+      "name": "title",
+      "type": "text"
+    },
+    {
+      "name": "source",
+      "type": "text"
+    },
+    {
+      "defaultValue": "{{published}}",
+      "name": "published",
+      "type": "date"
+    },
+    {
+      "defaultValue": "{{date}}",
+      "name": "created",
+      "type": "date"
+    },
+    {
+      "name": "description",
+      "type": "text"
+    },
+    {
+      "name": "tags",
+      "type": "multitext"
+    },
+    {
+      "defaultValue": "{{url}}",
+      "name": "url",
+      "type": "text"
+    },
+    {
+      "defaultValue": "{{last-modified}}",
+      "name": "last-modified",
+      "type": "date"
+    },
+    {
+      "defaultValue": "{{image-count}}",
+      "name": "image-count",
+      "type": "number"
+    },
+    {
+      "name": "{{\"a summary of the page\"}}",
+      "type": "text"
+    },
+    {
+      "defaultValue": "{{author|split:\\\", \\\"|wikilink|join}}",
+      "name": "author",
+      "type": "multitext"
+    },
+    {
+      "name": "reviewed",
+      "type": "text"
+    },
+    {
+      "defaultValue": "{{meta:name:octolytics-dimension-user_login}}",
+      "name": "owner",
+      "type": "text"
+    },
+    {
+      "defaultValue": "{{selector:.Layout-sidebar a?href|first}}",
+      "name": "website",
+      "type": "text"
+    },
+    {
+      "defaultValue": "{{selector:#repo-stars-counter-star?title}}",
+      "name": "stars",
+      "type": "number"
+    },
+    {
+      "defaultValue": "{{selector:span[class=\\\"g3\\\"]?title|last|date:\\\"YYYY-MM-DDTHH:mm\\\"}}",
+      "name": "received",
+      "type": "datetime"
+    },
+    {
+      "defaultValue": "{{selector:div.ha > h2}}",
+      "name": "subject",
+      "type": "text"
+    },
+    {
+      "defaultValue": "{{meta:property:og:title}}",
+      "name": "og_title",
+      "type": "text"
+    },
+    {
+      "defaultValue": "{{meta:property:og:description}}",
+      "name": "og_description",
+      "type": "text"
+    },
+    {
+      "defaultValue": "{{meta:property:og:image}}",
+      "name": "og_image",
+      "type": "text"
+    },
+    {
+      "defaultValue": "{{words}}",
+      "name": "word_count",
+      "type": "number"
+    },
+    {
+      "name": "{{title|split:' • '|first|split:'on Instagram: '|first}}",
+      "type": "text"
+    },
+    {
+      "defaultValue": "{{date}}",
+      "name": "date_captured",
+      "type": "datetime"
+    },
+    {
+      "defaultValue": "{{image}}",
+      "name": "image",
+      "type": "text"
+    }
+  ],
+  "reader_settings": {
+    "fontSize": 1.5,
+    "lineHeight": 1.6,
+    "maxWidth": 38,
+    "theme": "default",
+    "themeMode": "auto"
+  },
+  "stats": {
+    "addToObsidian": 106,
+    "copyToClipboard": 6,
+    "saveFile": 4,
+    "share": 0
+  },
+  "template_1741706557795njvogz465": {
+    "id": "1741706557795njvogz465",
+    "name": "Default",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "Clippings",
+    "noteContentFormat": "{{content}}",
+    "context": "",
+    "properties": [
+      {
+        "id": "1741706557795guizp6lrh",
+        "name": "title",
+        "value": "{{dataset-name}}",
+        "type": "text"
+      },
+      {
+        "id": "17417065577950vlcjq82d",
+        "name": "source",
+        "value": "{{url}}",
+        "type": "text"
+      },
+      {
+        "id": "17417065577958w1hf1vqg",
+        "name": "published",
+        "value": "{{published}}",
+        "type": "date"
+      },
+      {
+        "id": "174170655779508jw3p526",
+        "name": "created",
+        "value": "{{date}}",
+        "type": "date"
+      },
+      {
+        "id": "1741706557795cgobx6zn4",
+        "name": "description",
+        "value": "{{description}}",
+        "type": "text"
+      },
+      {
+        "id": "1741706557795dhnsicnx8",
+        "name": "tags",
+        "value": "clippings",
+        "type": "multitext"
+      },
+      {
+        "id": "1741786175082vjfwu9qi3",
+        "name": "{{\"a summary of the page\"}}",
+        "value": "{{content}}",
+        "type": "text"
+      }
+    ],
+    "triggers": []
+  },
+  "template_1741784616805ajypgvvtq": {
+    "id": "1741784616805ajypgvvtq",
+    "name": "describe_Images",
+    "behavior": "create",
+    "noteNameFormat": "{{img}}",
+    "path": "Clippings",
+    "noteContentFormat": "",
+    "properties": [
+      {
+        "id": "17417846991934jbnm2fkm",
+        "name": "source",
+        "value": "",
+        "type": "text"
+      },
+      {
+        "id": "174178470679396qovxla2",
+        "name": "description",
+        "value": "",
+        "type": "text"
+      },
+      {
+        "id": "17417847090284a8w60661",
+        "name": "tags",
+        "value": "",
+        "type": "multitext"
+      }
+    ],
+    "triggers": [],
+    "context": ""
+  },
+  "template_1741785345652ssa2duehw": {
+    "id": "1741785345652ssa2duehw",
+    "name": "New template",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "Clippings",
+    "noteContentFormat": "{{content}}",
+    "properties": [],
+    "triggers": [],
+    "context": ""
+  },
+  "template_17417853498323563vdp": {
+    "schemaVersion": "0.1.0",
+    "name": "Web Images Documentation",
+    "behavior": "create",
+    "noteContentFormat": "",
+    "properties": [
+      {
+        "id": "1741785349835qt5p2sj",
+        "name": "title",
+        "value": "{{page-title}} - Image Index",
+        "type": "text"
+      },
+      {
+        "id": "1741785349835smiv0uu",
+        "name": "url",
+        "value": "{{url}}",
+        "type": "text"
+      },
+      {
+        "id": "17417853498353frie80",
+        "name": "created",
+        "value": "{{date}}",
+        "type": "date"
+      },
+      {
+        "id": "1741785349835h2ov8si",
+        "name": "last-modified",
+        "value": "{{last-modified}}",
+        "type": "date"
+      },
+      {
+        "id": "1741785349835v9eg6i3",
+        "name": "image-count",
+        "value": "{{image-count}}",
+        "type": "number"
+      },
+      {
+        "id": "17417855601175oq17mahh",
+        "name": "tags",
+        "value": "web-images",
+        "type": "multitext"
+      }
+    ],
+    "triggers": [],
+    "noteNameFormat": "{{page-title}} - Images",
+    "path": "Web Images",
+    "id": "17417853498323563vdp",
+    "context": ""
+  },
+  "template_1744913206669bet61jnnf": {
+    "id": "1744913206669bet61jnnf",
+    "name": "New template 1",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "Clippings",
+    "noteContentFormat": "{{content}}",
+    "properties": [],
+    "triggers": [],
+    "context": ""
+  },
+  "template_1744913209446h624gkb": {
+    "schemaVersion": "0.1.0",
+    "name": "fullHtml",
+    "behavior": "create",
+    "noteContentFormat": "\n#webclip/unread\n\n# {{title}}\n\n{{fullHtml|markdown}}",
+    "properties": [
+      {
+        "id": "1744913209447al4c64c",
+        "name": "created",
+        "value": "{{time|date:\\\"YYYY-MM-DDTHH:mm:ssZ\\\"}}",
+        "type": "date"
+      },
+      {
+        "id": "17449132094474cov2r1",
+        "name": "reviewed",
+        "value": "",
+        "type": "text"
+      },
+      {
+        "id": "1744913209447i0v58by",
+        "name": "url",
+        "value": "{{url}}",
+        "type": "text"
+      },
+      {
+        "id": "1744913209447yszglti",
+        "name": "title",
+        "value": "{{title}}",
+        "type": "text"
+      },
+      {
+        "id": "1744913209447x2d2icn",
+        "name": "author",
+        "value": "{{author|split:\\\",\\\"|join}}",
+        "type": "multitext"
+      },
+      {
+        "id": "1744913209447o7cqmci",
+        "name": "published",
+        "value": "{{published|date:\\\"YYYY-MM-DD\\\"}}",
+        "type": "date"
+      },
+      {
+        "id": "17449132094475gyls39",
+        "name": "description",
+        "value": "{{description}}",
+        "type": "text"
+      }
+    ],
+    "triggers": [],
+    "noteNameFormat": "{{published|date:\"YYYY-MM-DD\"}} WEB {{title|safe_name}}",
+    "path": "webclips",
+    "id": "1744913209446h624gkb"
+  },
+  "template_1744913255621c58xwscxb": {
+    "id": "1744913255621c58xwscxb",
+    "name": "New template 2",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "Clippings",
+    "noteContentFormat": "{{content}}",
+    "properties": [],
+    "triggers": [],
+    "context": ""
+  },
+  "template_17449132582051c5vwa2": {
+    "schemaVersion": "0.1.0",
+    "name": "contentHtml",
+    "behavior": "create",
+    "noteContentFormat": "\n#webclip/unread\n\n# {{title}}\n\n{{contentHtml:|markdown}}",
+    "properties": [
+      {
+        "id": "1744913258206t3uizdd",
+        "name": "created",
+        "value": "{{time|date:\\\"YYYY-MM-DDTHH:mm:ssZ\\\"}}",
+        "type": "date"
+      },
+      {
+        "id": "1744913258206mq82i2f",
+        "name": "reviewed",
+        "value": "",
+        "type": "text"
+      },
+      {
+        "id": "1744913258206e70gkjy",
+        "name": "url",
+        "value": "{{url}}",
+        "type": "text"
+      },
+      {
+        "id": "1744913258206j79jwic",
+        "name": "title",
+        "value": "{{title}}",
+        "type": "text"
+      },
+      {
+        "id": "1744913258206w7dn3rg",
+        "name": "author",
+        "value": "{{author|split:\\\",\\\"|join}}",
+        "type": "multitext"
+      },
+      {
+        "id": "1744913258206594b3jn",
+        "name": "published",
+        "value": "{{published|date:\\\"YYYY-MM-DD\\\"}}",
+        "type": "date"
+      },
+      {
+        "id": "1744913258206awxagk5",
+        "name": "description",
+        "value": "{{description}}",
+        "type": "text"
+      }
+    ],
+    "triggers": [],
+    "noteNameFormat": "{{published|date:\"YYYY-MM-DD\"}} WEB {{title|safe_name}}",
+    "path": "webclips",
+    "id": "17449132582051c5vwa2"
+  },
+  "template_1744913272858du731bm0d": {
+    "id": "1744913272858du731bm0d",
+    "name": "New template 3",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "Clippings",
+    "noteContentFormat": "{{content}}",
+    "properties": [],
+    "triggers": [],
+    "context": ""
+  },
+  "template_1744913275827mxxizwh": {
+    "schemaVersion": "0.1.0",
+    "name": "GitHub Repository",
+    "behavior": "create",
+    "noteContentFormat": "## README\n\n{{selectorHtml:article|markdown}}\n\n",
+    "properties": [
+      {
+        "id": "1744913275829jcnzsl5",
+        "name": "created",
+        "value": "{{time|date:\\\"YYYY-MM-DDTHH:mm:ssZ\\\"}}",
+        "type": "date"
+      },
+      {
+        "id": "1744913275829kc7bmlr",
+        "name": "reviewed",
+        "value": "",
+        "type": "text"
+      },
+      {
+        "id": "1744913275829t01loe0",
+        "name": "url",
+        "value": "{{url}}",
+        "type": "text"
+      },
+      {
+        "id": "1744913275829l6fqtz2",
+        "name": "title",
+        "value": "{{selector:#repo-title-component a}}",
+        "type": "text"
+      },
+      {
+        "id": "1744913275829t3lvmvh",
+        "name": "owner",
+        "value": "{{meta:name:octolytics-dimension-user_login}}",
+        "type": "text"
+      },
+      {
+        "id": "17449132758295j69fr1",
+        "name": "website",
+        "value": "{{selector:.Layout-sidebar a?href|first}}",
+        "type": "text"
+      },
+      {
+        "id": "1744913275829zjm62fi",
+        "name": "description",
+        "value": "{{selector:.Layout-sidebar p|first}}",
+        "type": "text"
+      },
+      {
+        "id": "174491327582910s6jek",
+        "name": "stars",
+        "value": "{{selector:#repo-stars-counter-star?title}}",
+        "type": "number"
+      }
+    ],
+    "triggers": [],
+    "noteNameFormat": "{{selector:relative-time?datetime|first|date:\"YYYY-MM-DD\"}} GITHUB {{meta:name:octolytics-dimension-user_login}} {{selector:#repo-title-component a}}: {{selector:.Layout-sidebar p|first}}",
+    "path": "webclips",
+    "id": "1744913275827mxxizwh"
+  },
+  "template_1744913288329bnpxg6ehg": {
+    "id": "1744913288329bnpxg6ehg",
+    "name": "New template 4",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "Clippings",
+    "noteContentFormat": "{{content}}",
+    "properties": [],
+    "triggers": [],
+    "context": ""
+  },
+  "template_17449132910369venq2f": {
+    "schemaVersion": "0.1.0",
+    "name": "Google Mail",
+    "behavior": "create",
+    "noteContentFormat": "\n#mail/unread\n\n> [!INFO]+ Message details\n> Received: {{selector:span[class=\"g3\"]?title|last|date:\"YYYY-MM-DDTHH:mm\"}}\n> Subject: {{selector:div.ha > h2}}\n\n\n# {{selector:div.ha > h2}}\n\n{{selectorHtml:div.a3s|replace:\"tbody\":\"\"|replace:\"table\":\"\"|replace:\"td\":\"\"|replace:\"tr\":\"\"|markdown|strip_tags:(\"border\")|replace:\"<>\":\"\"|replace:\"     \":\"\"|replace:\"    \":\"\"}}\n",
+    "properties": [
+      {
+        "id": "1744913291038hvh4vd8",
+        "name": "created",
+        "value": "{{time|date:\\\"YYYY-MM-DDTHH:mm:ssZ\\\"}}",
+        "type": "date"
+      },
+      {
+        "id": "1744913291038dhz8ul7",
+        "name": "reviewed",
+        "value": "",
+        "type": "text"
+      },
+      {
+        "id": "174491329103890i90ls",
+        "name": "url",
+        "value": "{{url}}",
+        "type": "text"
+      },
+      {
+        "id": "17449132910388ypl52e",
+        "name": "received",
+        "value": "{{selector:span[class=\\\"g3\\\"]?title|last|date:\\\"YYYY-MM-DDTHH:mm\\\"}}",
+        "type": "datetime"
+      },
+      {
+        "id": "17449132910383zc3som",
+        "name": "subject",
+        "value": "{{selector:div.ha > h2}}",
+        "type": "text"
+      }
+    ],
+    "triggers": [
+      "https://mail.google.com/mail"
+    ],
+    "noteNameFormat": "{{selector:span[class=\"g3\"]?title|date:\"YYYY-MM-DD\"}} MAIL {{selector:div.ha > h2|safe_name}}",
+    "path": "mail",
+    "id": "17449132910369venq2f"
+  },
+  "template_17449133086761buudxf6n": {
+    "id": "17449133086761buudxf6n",
+    "name": "New template 5",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "Clippings",
+    "noteContentFormat": "{{content}}",
+    "properties": [],
+    "triggers": [],
+    "context": ""
+  },
+  "template_1744913311402d858urc": {
+    "schemaVersion": "0.1.0",
+    "name": "selectorHtml",
+    "behavior": "create",
+    "noteContentFormat": "\n#webclip/unread\n\n# {{title}}\n{{selectorHtml:header|markdown}}\n{{selectorHtml:body|markdown}}",
+    "properties": [
+      {
+        "id": "17449133114027c3obms",
+        "name": "created",
+        "value": "{{time|date:\\\"YYYY-MM-DDTHH:mm:ssZ\\\"}}",
+        "type": "date"
+      },
+      {
+        "id": "1744913311402wznp4u7",
+        "name": "reviewed",
+        "value": "",
+        "type": "text"
+      },
+      {
+        "id": "1744913311402ra551qq",
+        "name": "url",
+        "value": "{{url}}",
+        "type": "text"
+      },
+      {
+        "id": "17449133114021f4p5z0",
+        "name": "title",
+        "value": "{{title}}",
+        "type": "text"
+      },
+      {
+        "id": "1744913311402gllvadn",
+        "name": "author",
+        "value": "{{author|split:\\\",\\\"|join}}",
+        "type": "multitext"
+      },
+      {
+        "id": "1744913311402a7bnyvy",
+        "name": "published",
+        "value": "{{published|date:\\\"YYYY-MM-DD\\\"}}",
+        "type": "date"
+      },
+      {
+        "id": "1744913311402et5ut2o",
+        "name": "description",
+        "value": "{{description}}",
+        "type": "text"
+      }
+    ],
+    "triggers": [],
+    "noteNameFormat": "{{published|date:\"YYYY-MM-DD\"}} WEB {{title|safe_name}}",
+    "path": "webclips",
+    "id": "1744913311402d858urc",
+    "context": ""
+  },
+  "template_17449133270288pxmplz": {
+    "schemaVersion": "0.1.0",
+    "name": "Default (1)",
+    "behavior": "create",
+    "noteContentFormat": "\n#webclip/unread\n\n# {{title}}\n\n{{content}}",
+    "properties": [
+      {
+        "id": "1744913327029jw92qih",
+        "name": "created",
+        "value": "{{time|date:\\\"YYYY-MM-DDTHH:mm:ssZ\\\"}}",
+        "type": "date"
+      },
+      {
+        "id": "1744913327029o8f59le",
+        "name": "reviewed",
+        "value": "",
+        "type": "text"
+      },
+      {
+        "id": "1744913327029zmun5h5",
+        "name": "url",
+        "value": "{{url}}",
+        "type": "text"
+      },
+      {
+        "id": "1744913327029xkpzru6",
+        "name": "title",
+        "value": "{{title}}",
+        "type": "text"
+      },
+      {
+        "id": "1744913327029q8shyl7",
+        "name": "author",
+        "value": "{{author|split:\\\",\\\"|join}}",
+        "type": "multitext"
+      },
+      {
+        "id": "17449133270291cjd80o",
+        "name": "published",
+        "value": "{{published|date:\\\"YYYY-MM-DD\\\"}}",
+        "type": "date"
+      },
+      {
+        "id": "1744913327029jfrcawk",
+        "name": "description",
+        "value": "{{description}}",
+        "type": "text"
+      }
+    ],
+    "triggers": [],
+    "noteNameFormat": "{{published|date:\"YYYY-MM-DD\"}} WEB {{title|safe_name}}",
+    "path": "webclips",
+    "id": "17449133270288pxmplz"
+  },
+  "template_1748479437638cv36f4bcv": {
+    "id": "1748479437638cv36f4bcv",
+    "name": "New template 6",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "Clippings",
+    "noteContentFormat": "{{content}}",
+    "properties": [],
+    "triggers": [],
+    "context": ""
+  },
+  "template_1748479440863maipxep": {
+    "schemaVersion": "0.1.0",
+    "name": "ChatGPT",
+    "behavior": "create",
+    "noteContentFormat": "{{selectorHtml:article[data-testid*=\"conversation-turn\"]|replace:\"/<svg.*?svg>/g\":\"### ChatGPT\\:\"|join:\"\\n\\n\"|markdown|replace:(\"\\\\###\":\"###\", \"##### You said\": \"### You:\")}}\n",
+    "properties": [
+      {
+        "id": "1748479440863dkl1b1q",
+        "name": "title",
+        "value": "{{title}}",
+        "type": "text"
+      },
+      {
+        "id": "1748479440863zajc6mo",
+        "name": "source",
+        "value": "{{url}}",
+        "type": "text"
+      },
+      {
+        "id": "1748479440863ochaf3g",
+        "name": "author",
+        "value": "{{author|split:\\\", \\\"|wikilink|join}}",
+        "type": "multitext"
+      },
+      {
+        "id": "1748479440863oflpqim",
+        "name": "published",
+        "value": "{{published}}",
+        "type": "date"
+      },
+      {
+        "id": "1748479440863z5i2m55",
+        "name": "created",
+        "value": "{{date}}",
+        "type": "date"
+      },
+      {
+        "id": "1748479440863do7oxa5",
+        "name": "description",
+        "value": "{{description}}",
+        "type": "text"
+      },
+      {
+        "id": "17484794408630or7pi5",
+        "name": "tags",
+        "value": "chatgpt/conversation",
+        "type": "multitext"
+      }
+    ],
+    "triggers": [
+      "https://chatgpt.com/share",
+      "https://chatgpt.com/c"
+    ],
+    "noteNameFormat": "{{title}}",
+    "path": "Clippings",
+    "id": "1748479440863maipxep"
+  },
+  "template_1748480971374213i3fcpx": [
+    "ᯡࡅ䁬⁼ၦǸƀεPৠ尬晠♜挀ೠㆠܠṀǁ=䁣ÖŬ゠๽䄎$N盍ᐠ涸䐨⟂(滠˹䀻䰠㶠Ꮇ㥍癳᰺ᢉ༆滠౻㖴垀恢悧䟐ؓ㮹╉⮠ヘ䰲䥦ҀθƼ牆ᅟۃѡᶅ嗒௻ǩ熩ℯា䍲以劗ㅧ‡娠崦Ⴖ䰬ᘴ⭊呒㈳泴㓸࠻䠠 "
+  ],
+  "template_1748481131668s3idxq5": [
+    "ᯡࡓ䆬ƀ匥堰恕త猡ᘧ堮戡㡠àຠ〈≠͢ܤ烠␠ਸ瀥暬じ`ࡀଁ斯䁄儠㦬๐ᩀ¬ダဣ㮅⚁દķʼⱼĄಀƩ㋄ℌ曳寏むุᰠ沀ę䆙ӄÞ悥#彪ྎ挅欒ඬ〠慼ᝇ૦濌急刄㡚㵎)弯䜊⿱䊦੝幐ଜ䠻䇇杲ъુ㶻ⷠỏ➝K☡⠦栣ࠡ湐䔨ឦ᱙渻ઐ瀢甪祙䋢甅㷳懼࡙扮Ƙᮠ瑽悤ެª䐂ᨐᴂ㳻*᮰瑀Ӏ巆⎵校眎Đ㾩ᩫᆠ簨ᨋ全ࢊ䰡㧙卐أ灠ᰡ௥爐⴬ลე甼݇怡ҳᛷ瘣琼⨣Ѱ䑐ᅜՠ℄灨ৡ峮ᙇ௤ऴ滠凣ያ㡽㇡⒜,挤磤࠶ܣ瀠甥侭ᓍ慔ྠϪᒸ⥣`灄Ⅲᕡウ樣戀ࢳ⠣Ջᢄ=䀡〠ᰡ夬䀣ᣨ;ᱟ甁庠ন䐭悦㦹䞉ᣔ᪡Щᢤ᭴痉䋔ܠԔ᭳ᠠȇ㌥咗㏸ℚǀ瑑൧㈏㱐ɛ絲᤹ᲃᡣʳữᢟ⽴ၰ䮅愫䋌䁕嶋氖О炌Ჯ緥䐶ᤁ哓ᔶ䟀ޤㅦ唔㍹傧ᠻ⩼┈嵌澗匱㤠㷫厍㦎㟅᰻䷽儱煭㎸枱ៈ瑁獂憵吿εἢ⒜㎨Π䈷䂉ᗕ㋸䖫ኰ㉚֔‴Ā᱘₹乓䑱⠩cᬩݴ瀺极丢䅂摥ຑ㍗ෂ᭜℀౦嚂㡋ৣ濝ㄡ්睽⷟匠↧働ᶠր⹠  "
+  ],
+  "template_1748481424407ortyzfep8": {
+    "id": "1748481424407ortyzfep8",
+    "name": "New template 7",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "Clippings",
+    "noteContentFormat": "{{content}}",
+    "properties": [],
+    "triggers": [],
+    "context": ""
+  },
+  "template_1748481430267aaxrlwt": {
+    "schemaVersion": "0.1.0",
+    "name": "Pinterest Clipper Avançado",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "Clippings/Pinterest",
+    "noteContentFormat": "#webclip/unread\n\n# {{title}}\n\n![]({{meta:og:image}})\n\n[🔗 Ver no Pinterest]({{url}})\n\n{{selectorHtml:body|markdown}}",
+    "properties": [
+      {
+        "id": "1748481430268fdn2se1",
+        "name": "created",
+        "value": "{{date}}",
+        "type": "date"
+      },
+      {
+        "id": "1748481430268tigwu17",
+        "name": "tags",
+        "value": "webclip, pinterest",
+        "type": "multitext"
+      }
+    ],
+    "triggers": [
+      "https://br.pinterest.com"
+    ],
+    "id": "1748481430267aaxrlwt"
+  },
+  "template_1748482012830wab9dmj": {
+    "schemaVersion": "0.1.0",
+    "name": "Pinterest Visual Clean (1)",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "/",
+    "noteContentFormat": "---\ncreated: {{date}}\ntitle: \"{{title}}\"\nurl: \"{{url}}\"\ntags: [#webclip/pinterest]\n---\n\n#webclip/unread\n\n# {{title}}\n\n![]({{meta:og:image}})\n\n[🔗 Ver no Pinterest]({{url}})\n\n{{selectorHtml:body|markdown}}\n\n---\nClipping feito com Web Clipper Obsidian.",
+    "properties": [
+      {
+        "id": "1748482012830cuz65v2",
+        "name": "created",
+        "value": "{{date}}",
+        "type": "date"
+      },
+      {
+        "id": "1748482012830hyqcwbl",
+        "name": "url",
+        "value": "{{url}}",
+        "type": "text"
+      },
+      {
+        "id": "1748482012830lz45qnb",
+        "name": "tags",
+        "value": "webclip, pinterest",
+        "type": "multitext"
+      }
+    ],
+    "triggers": [
+      "https://br.pinterest.com/"
+    ],
+    "id": "1748482012830wab9dmj",
+    "context": ""
+  },
+  "template_175262024749457hpklfqk": {
+    "id": "175262024749457hpklfqk",
+    "name": "behance",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "Clippings",
+    "noteContentFormat": "{{content}}\n{{selectorHtml:main|markdown}}\n\n#site-content > div > div.Project-project-z8i.Project-horizontalPadding-f14.Project-fullPage-WM8.Project-accessibilityOutlines-K0R > div > div.Project-main-oWL",
+    "properties": [],
+    "triggers": [],
+    "context": ""
+  },
+  "template_1752854888865x8q4865mr": {
+    "id": "1752854888865x8q4865mr",
+    "name": "New template 8",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "Clippings",
+    "noteContentFormat": "{{content}}",
+    "properties": [],
+    "triggers": [],
+    "context": ""
+  },
+  "template_1752854978401k8z023af6": {
+    "id": "1752854978401k8z023af6",
+    "name": "New template 9",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "Clippings",
+    "noteContentFormat": "{{content}}",
+    "properties": [],
+    "triggers": [],
+    "context": ""
+  },
+  "template_1752855071189enqttur": {
+    "schemaVersion": "0.1.0",
+    "name": "Universal (Genérico)",
+    "behavior": "create",
+    "noteContentFormat": "---\ntitle: \"{{title}}\"\nurl: \"{{url}}\"\nsite: \"{{site}}\"\nauthor: \"{{author}}\"\ndescription: \"{{description}}\"\ncaptured_at: \"{{date|date:'YYYY-MM-DD HH:mm'}}\"\ntags: [webclip, universal]\nimages:\n  {{#each selector:img?src}}\n  - \"{{this}}\"\n  {{/each}}\nmeta:\n  og_title: \"{{meta:property:og:title}}\"\n  og_description: \"{{meta:property:og:description}}\"\n  og_image: \"{{meta:property:og:image}}\"\n  og_type: \"{{meta:property:og:type}}\"\n---\n\n# {{title}}\n\n## Informações\n- **Site:** {{site}}\n- **Autor:** {{author}}\n- **URL:** {{url}}\n- **Capturado:** {{date|date:'DD/MM/YYYY HH:mm'}}\n\n## Descrição\n{{description}}\n\n## Meta Tags\n- **OG Title:** {{meta:property:og:title}}\n- **OG Description:** {{meta:property:og:description}}\n- **OG Type:** {{meta:property:og:type}}\n\n## Imagens\n{{#each selector:img?src}}\n![Imagem {{@index}}]({{this}})\n{{/each}}\n\n## Destaques\n{{#each highlights}}\n- {{this}}\n{{/each}}\n\n## Conteúdo\n{{content}}\n\n---\n**Fonte:** [{{title}}]({{url}})",
+    "properties": [
+      {
+        "id": "1752855071203w93qmc7",
+        "name": "og_title",
+        "value": "{{meta:property:og:title}}",
+        "type": "text"
+      },
+      {
+        "id": "17528550712038jzaq0k",
+        "name": "og_description",
+        "value": "{{meta:property:og:description}}",
+        "type": "text"
+      },
+      {
+        "id": "1752855071203g5n6c7j",
+        "name": "og_image",
+        "value": "{{meta:property:og:image}}",
+        "type": "text"
+      }
+    ],
+    "triggers": [],
+    "noteNameFormat": "{{date|date:'YYYY-MM-DD'}} - {{title|safe_name}}",
+    "path": "Clippings",
+    "id": "1752855071189enqttur"
+  },
+  "template_1752855077481gu6uj3f": {
+    "schemaVersion": "0.1.0",
+    "name": "Artigo Genérico",
+    "behavior": "create",
+    "noteContentFormat": "---\ntitle: \"{{title}}\"\nauthor: \"{{author}}\"\nurl: \"{{url}}\"\nsite: \"{{site}}\"\npublished: \"{{published|date:'YYYY-MM-DD'}}\"\ncaptured_at: \"{{date|date:'YYYY-MM-DD HH:mm'}}\"\ndescription: \"{{description}}\"\ntags: [artigo, webclip]\nword_count: {{words}}\n---\n\n# {{title}}\n\n> **Resumo:** {{description}}\n\n## Informações\n- **Autor:** {{author}}\n- **Site:** {{site}}\n- **Publicado:** {{published|date:'DD/MM/YYYY'}}\n- **Palavras:** {{words}}\n\n## Destaques\n{{#each highlights}}\n- {{this}}\n{{/each}}\n\n## Conteúdo\n{{content}}\n\n---\n**Fonte:** [{{title}}]({{url}})",
+    "properties": [
+      {
+        "id": "1752855077489rqkgsaz",
+        "name": "title",
+        "value": "{{title}}",
+        "type": "text"
+      },
+      {
+        "id": "17528550774892mv2e08",
+        "name": "author",
+        "value": "{{author}}",
+        "type": "multitext"
+      },
+      {
+        "id": "1752855077489a2uypre",
+        "name": "url",
+        "value": "{{url}}",
+        "type": "text"
+      },
+      {
+        "id": "1752855077489tjehb6t",
+        "name": "published",
+        "value": "{{published}}",
+        "type": "date"
+      },
+      {
+        "id": "17528550774894jcpbi9",
+        "name": "word_count",
+        "value": "{{words}}",
+        "type": "number"
+      }
+    ],
+    "triggers": [],
+    "noteNameFormat": "{{date|date:'YYYY-MM-DD'}} - {{title|safe_name}}",
+    "path": "Clippings/Artigos",
+    "id": "1752855077481gu6uj3f"
+  },
+  "template_1752908152799glfd8ab5p": {
+    "id": "1752908152799glfd8ab5p",
+    "name": "New template 10",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "Clippings",
+    "noteContentFormat": "{{content}}",
+    "properties": [],
+    "triggers": [],
+    "context": ""
+  },
+  "template_1752908187871sql7jknra": {
+    "id": "1752908187871sql7jknra",
+    "name": "New template 11",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "Clippings",
+    "noteContentFormat": "{{content}}",
+    "properties": [],
+    "triggers": [],
+    "context": ""
+  },
+  "template_175290991998413c1h455j": {
+    "id": "175290991998413c1h455j",
+    "name": "New template 12",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "Clippings",
+    "noteContentFormat": "{{content}}",
+    "properties": [
+      {
+        "id": "1752910265602mmvrxf3jt",
+        "name": "{{title|split:' • '|first|split:'on Instagram: '|first}}",
+        "value": "{{title|split:' • '|first|split:'on Instagram: '|first}}",
+        "type": "text"
+      }
+    ],
+    "triggers": [],
+    "context": ""
+  },
+  "template_1752910489837btkb1qe": {
+    "schemaVersion": "0.1.0",
+    "name": "Instagram Básico",
+    "behavior": "create",
+    "noteContentFormat": "# Instagram Post\n\nURL: {{url}}\nTítulo: {{title}}\nData: {{date}}\n\n{{content}}",
+    "properties": [
+      {
+        "id": "1752910489837ubgacx3",
+        "name": "url",
+        "value": "{{url}}",
+        "type": "text"
+      }
+    ],
+    "triggers": [
+      "https://www.instagram.com/p/"
+    ],
+    "noteNameFormat": "Instagram {{date}}",
+    "path": "Instagram",
+    "id": "1752910489837btkb1qe"
+  },
+  "template_1752910710597hvqkd899u": {
+    "id": "1752910710597hvqkd899u",
+    "name": "New template 13",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "Clippings",
+    "noteContentFormat": "{{content}}",
+    "properties": [],
+    "triggers": [],
+    "context": ""
+  },
+  "template_175291089077204qn6x1": {
+    "schemaVersion": "0.1.0",
+    "name": "Instagram v2 - Com Imagens",
+    "behavior": "create",
+    "noteContentFormat": "---\ntitle: \"{{title}}\"\nurl: \"{{url}}\"\ndate_captured: \"{{date}}\"\nauthor: \"{{author}}\"\nimage: \"{{image}}\"\ntags: [\"instagram\", \"social\"]\n---\n\n# {{title}}\n\n**👤 Perfil:** {{author}}\n**🔗 URL:** {{url}}\n**📅 Data:** {{date}}\n**🌐 Site:** {{site}}\n\n## 🖼️ Imagem Principal\n![]({{image}})\n\n## 📝 Conteúdo\n{{content}}\n\n## ⭐ Destaques\n{{highlights}}\n\n## 📄 Descrição\n{{description}}\n\n## 🏷️ Meta Dados\n- **Domain:** {{domain}}\n- **Published:** {{published}}\n- **Word Count:** {{words}}",
+    "properties": [
+      {
+        "id": "1752910890773qrazj87",
+        "name": "title",
+        "value": "{{title}}",
+        "type": "text"
+      },
+      {
+        "id": "1752910890773xjt0jou",
+        "name": "url",
+        "value": "{{url}}",
+        "type": "text"
+      },
+      {
+        "id": "1752910890773bcaet3j",
+        "name": "author",
+        "value": "{{author}}",
+        "type": "multitext"
+      },
+      {
+        "id": "1752910890773cmtpetz",
+        "name": "image",
+        "value": "{{image}}",
+        "type": "text"
+      },
+      {
+        "id": "17529108907746f0npqc",
+        "name": "date_captured",
+        "value": "{{date}}",
+        "type": "datetime"
+      }
+    ],
+    "triggers": [
+      "https://www.instagram.com/p/",
+      "https://www.instagram.com/reel/"
+    ],
+    "noteNameFormat": "IG {{date}} - {{title}}",
+    "path": "Instagram",
+    "id": "175291089077204qn6x1"
+  },
+  "template_17529110401847bdrue1": {
+    "schemaVersion": "0.1.0",
+    "name": "Instagram Estável",
+    "behavior": "create",
+    "noteContentFormat": "---\ntitle: \"{{title}}\"\nurl: \"{{url}}\"\ndate: \"{{date}}\"\nauthor: \"{{author}}\"\nimage: \"{{image}}\"\ntags: [\"instagram\"]\n---\n\n# Instagram Post\n\n**URL:** {{url}}\n**Título:** {{title}}\n**Autor:** {{author}}\n**Data:** {{date}}\n\n## Imagem Principal\n![]({{image}})\n\n## Conteúdo\n{{content}}\n\n## Destaques\n{{highlights}}",
+    "properties": [
+      {
+        "id": "1752911040184lav2nnt",
+        "name": "title",
+        "value": "{{title}}",
+        "type": "text"
+      },
+      {
+        "id": "1752911040184zfcfoeh",
+        "name": "url",
+        "value": "{{url}}",
+        "type": "text"
+      },
+      {
+        "id": "1752911040184npcxxl4",
+        "name": "author",
+        "value": "{{author}}",
+        "type": "multitext"
+      }
+    ],
+    "triggers": [
+      "https://www.instagram.com/p/"
+    ],
+    "noteNameFormat": "IG - {{date}} - {{title}}",
+    "path": "Instagram",
+    "id": "17529110401847bdrue1"
+  },
+  "template_list": [
+    "17529110401847bdrue1",
+    "175291089077204qn6x1",
+    "1752910710597hvqkd899u",
+    "1752910489837btkb1qe",
+    "175290991998413c1h455j",
+    "1752908187871sql7jknra",
+    "1752908152799glfd8ab5p",
+    "1752855077481gu6uj3f",
+    "1752855071189enqttur",
+    "1752854978401k8z023af6",
+    "1752854888865x8q4865mr",
+    "175262024749457hpklfqk",
+    "1748482012830wab9dmj",
+    "1748481430267aaxrlwt",
+    "1748481424407ortyzfep8",
+    "1748479440863maipxep",
+    "1748479437638cv36f4bcv",
+    "17449133270288pxmplz",
+    "1744913311402d858urc",
+    "17449133086761buudxf6n",
+    "17449132910369venq2f",
+    "1744913288329bnpxg6ehg",
+    "1744913275827mxxizwh",
+    "1744913272858du731bm0d",
+    "17449132582051c5vwa2",
+    "1744913255621c58xwscxb",
+    "1744913209446h624gkb",
+    "1744913206669bet61jnnf",
+    "17417853498323563vdp",
+    "1741785345652ssa2duehw",
+    "1741784616805ajypgvvtq",
+    "1741706557795njvogz465"
+  ],
+  "vaults": []
+}

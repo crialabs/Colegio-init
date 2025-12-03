@@ -1,9 +1,17 @@
+"use client";
 import { Section } from 'lucide-react';
 
 import { CTA } from './cta';
 import { homeContent } from './data/home';
+import { useState, useEffect } from 'react';
 
 export function Metrics() {
+    const [mounted, setMounted] = useState(false);
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+  if (!mounted) return null;
+
   const c = homeContent.metrics;
   return (
     <Section className="bg-primary text-primary-foreground">

@@ -1,0 +1,63 @@
+{
+  "name": "@kit/database",
+  "private": true,
+  "version": "0.1.0",
+  "main": "./dist/index.js",
+  "source": "./src/index.ts",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist/**"
+  ],
+  "typesVersions": {
+    "*": {
+      "*": [
+        "src/*"
+      ]
+    }
+  },
+  "license": "MIT",
+  "scripts": {
+    "format": "prettier --check \"**/*.{mjs,ts,md,json}\"",
+    "typecheck": "tsc --noEmit",
+    "build": "tsup && pnpm copy-migration",
+    "dev": "tsup --watch  && pnpm copy-migration",
+    "copy-migration": "cp -r src/migration dist/",
+    "clean": "rimraf .turbo && rimraf node_modules && rimraf dist",
+    "db:introspect": "drizzle-kit introspect:pg --config=drizzle.config.ts",
+    "db:generate": "drizzle-kit generate:pg --config=drizzle.config.ts",
+    "db:check": "drizzle-kit check:pg --config=drizzle.config.ts",
+    "db:up": "drizzle-kit up:pg --config=drizzle.config.ts",
+    "db:drop": "drizzle-kit drop --config=drizzle.config.ts",
+    "db:studio": "drizzle-kit studio --config=drizzle.config.ts --port 8090",
+    "lint": "eslint \"**/*.{ts,tsx}\""
+  },
+  "devDependencies": {
+    "@kit/eslint-config": "workspace:*",
+    "@kit/prettier-config": "workspace:*",
+    "@kit/tsconfig": "workspace:*",
+    "@types/node": "^24.7.1",
+    "drizzle-kit": "^0.31.7",
+    "eslint": "^9.37.0",
+    "ts-node": "^10.9.1",
+    "tsup": "^7.2.0",
+    "tsx": "^4.21.0"
+  },
+  "eslintConfig": {
+    "extends": [
+      "@kit/eslint-config/base"
+    ]
+  },
+  "prettier": "@kit/prettier-config",
+  "dependencies": {
+    "@faker-js/faker": "^10.1.0",
+    "@kit/utils": "workspace:*",
+    "@neondatabase/serverless": "^1.0.2",
+    "argon2": "^0.44.0",
+    "dotenv": "^17.2.3",
+    "drizzle-orm": "^0.44.7",
+    "drizzle-zod": "^0.8.3",
+    "postgres": "^3.4.7",
+    "zennv": "^0.1.1",
+    "zod": "^3.25.32"
+  }
+}

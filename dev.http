@@ -1,0 +1,11 @@
+curl -X PUT 'http://localhost:54321/auth/v1/user' \
+-H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0" \
+-H "Authorization: Bearer USER_TOKEN" \
+-H "Content-Type: application/json" \
+-d '{
+    "email": "ogiovannimota@gmail.com",
+    "password": "new-password",
+    "data": {
+      "confirmed_at": "2025-11-29 20:22:00.193944+00",
+    }
+  }'
