@@ -7,21 +7,25 @@ import { NewsSection } from "../_components/home/news";
 import { Opportunities } from "../_components/home/opportunities";
 import { WhyUs } from "../_components/home/why-us";
 import AreasFormacao from "../_components/home/areas";
+import { PageBody } from "@kit/ui/page";
+import { SitePageHeader } from "../_components/site-page-header";
 
 export default function HomePage() {
     return (
-        <div className={'mt-4 flex flex-col space-y-24 py-14'}>
-            <div className={'container mx-auto'}>
-                <Hero />
-                <Opportunities />
-                <HighlightCourses />
-                <WhyUs />
-                <AreasFormacao />
-                <AdmissionMethods />
-                <NewsSection />
-                <Financing />
-                <Metrics />
-            </div>
-        </div>
+        <>
+            <PageBody>
+                <div className="flex flex-col space-y-24">
+                    <Hero />
+                    <Opportunities />
+                    <HighlightCourses />
+                    <WhyUs />
+                    <AreasFormacao />
+                    <AdmissionMethods />
+                    <NewsSection />
+                    <Financing />
+                    <Metrics />
+                </div>
+            </PageBody>
+        </>
     )
   }

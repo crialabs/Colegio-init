@@ -269,7 +269,7 @@ Many components follow compound patterns for flexibility:
 #### Polymorphic Components
 
 Components support `asChild` prop for composition:
-
+  
 ```tsx
 <Button asChild>
   <Link href="/dashboard">Dashboard</Link>
