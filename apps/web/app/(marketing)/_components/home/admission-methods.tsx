@@ -1,11 +1,14 @@
-"use client";
+'use client';
 
-import { ChevronRight, Section } from "lucide-react";
-import Link from "next/link";
-import { CTA } from "./cta";
-import { homeContent } from "./data/home";
+import { useEffect, useState } from 'react';
 
-import { useEffect, useState } from "react";
+import Link from 'next/link';
+
+import { ChevronRight } from 'lucide-react';
+
+import { Section } from '../section';
+import { CTA } from './cta';
+import { homeContent } from './data/home';
 
 export function AdmissionMethods() {
   const [mounted, setMounted] = useState(false);

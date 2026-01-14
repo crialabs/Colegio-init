@@ -1,10 +1,13 @@
-"use client";
-import Image from "next/image"
+'use client';
 
-import { Play, Section } from "lucide-react"
+import { useEffect, useState } from 'react';
 
-import { homeContent } from "./data/home"
-import { useEffect, useState } from "react";
+import Image from 'next/image';
+
+import { Play } from 'lucide-react';
+
+import { Section } from '../section';
+import { homeContent } from './data/home';
 
 export function WhyUs() {
   const [mounted, setMounted] = useState(false);

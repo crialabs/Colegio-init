@@ -1,6 +1,10 @@
-"use client";
-import { Badge, Section } from 'lucide-react';
+'use client';
+
 import { useEffect, useState } from 'react';
+
+import { Badge } from '@kit/ui/badge';
+
+import { Section } from '../section';
 import { CTA } from './cta';
 import { homeContent } from './data/home';
 
