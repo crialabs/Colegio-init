@@ -63,7 +63,7 @@ export function HighlightCourses() {
           href={homeContent.moreCoursesHref}
           label="Explore mais cursos"
           variant="outline"
-          className="bg-secondary text-black p-6"
+          className="bg-secondary text-secondary-foreground p-6"
         />
       </div>
     </section>
