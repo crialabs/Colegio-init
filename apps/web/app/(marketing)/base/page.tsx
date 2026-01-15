@@ -15,7 +15,6 @@ export default function HomePage() {
         <div className={'mt-4 flex flex-col space-y-24 py-14'}>
       <div className={'container mx-auto'}>
         <PageBody>
-            
             <Hero />
             <AdmissionMethods />
             <Financing />
