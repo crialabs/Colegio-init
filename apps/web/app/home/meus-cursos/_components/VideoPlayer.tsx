@@ -38,7 +38,7 @@ export function VideoPlayer({ videoUrl, titulo, onComplete }: VideoPlayerProps) 
           <div className="flex items-center gap-2">
             <Slider
               value={[progress]}
-              onValueChange={(val) => setProgress(val)}
+              onValueChange={(val) => setProgress(val[0])}
               max={100}
               className="flex-1"
             />
