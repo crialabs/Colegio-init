@@ -98,9 +98,8 @@ export default function AreasFormacao() {
                     <h3 className="text-xl font-bold text-charcoal-900 mb-3">
                       {curso.titulo}
                     </h3>
-                    <p className="text-charcoal-600 mb-4">{curso.descricao}</p>
                     <Link
-                      href="#"
+                      href={`/cursos/${curso.id}`}
                       className="text-primary-500 font-semibold hover:text-primary-600"
                     >
                       Saiba mais →
