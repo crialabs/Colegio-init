@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
-import { Search, Filter, Star, Users, Clock } from 'lucide-react'
+import { Search, Star, Users, Clock } from 'lucide-react'
 import { Input } from '@kit/ui/input'
 import { Button } from '@kit/ui/button'
 import { Badge } from '@kit/ui/badge'
