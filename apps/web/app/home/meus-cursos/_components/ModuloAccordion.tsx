@@ -74,7 +74,7 @@ export function ModuloAccordion({ modulos, cursoSlug }: ModuloAccordionProps) {
                 )}
 
                 <Link
-                  href={`/cursos/${cursoSlug}/aulas/${aula.slug}`}
+                  href={`/home/meus-cursos/${cursoSlug}/aulas/${aula.slug}`}
                   className={`flex-1 text-sm ${
                     aula.bloqueado
                       ? 'text-muted-foreground cursor-not-allowed'

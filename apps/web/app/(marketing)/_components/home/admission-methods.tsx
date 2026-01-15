@@ -11,7 +11,7 @@ const c = homeContent.admissions;
 export function AdmissionMethods() {
   return (
     // 2. Use the standard HTML <section> tag instead of the icon component
-    <div className={'container mx-auto bg-blue-900 p-7'}>
+    <section className={'container mx-auto bg-blue-900 p-7'}>
         <div
           className={'flex flex-col space-y-2 xl:space-y-2 2xl:space-y-12'}
         >
@@ -41,6 +41,6 @@ export function AdmissionMethods() {
           </Link>
         ))}
       </div>
-    </div>
+    </section>
   );
 }
