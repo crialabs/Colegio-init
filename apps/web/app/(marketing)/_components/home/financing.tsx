@@ -1,8 +1,10 @@
-"use client";
-import { Section } from "lucide-react"
-import { homeContent } from "./data/home"
-import { CTA } from "./cta"
-import { useState, useEffect } from "react";
+'use client';
+
+import { useEffect, useState } from 'react';
+
+import { Section } from '../section';
+import { CTA } from './cta';
+import { homeContent } from './data/home';
 
 export function Financing() {
     const [mounted, setMounted] = useState(false);

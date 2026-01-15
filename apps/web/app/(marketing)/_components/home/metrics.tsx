@@ -1,9 +1,10 @@
-"use client";
-import { Section } from 'lucide-react';
+'use client';
 
+import { useEffect, useState } from 'react';
+
+import { Section } from '../section';
 import { CTA } from './cta';
 import { homeContent } from './data/home';
-import { useState, useEffect } from 'react';
 
 export function Metrics() {
     const [mounted, setMounted] = useState(false);

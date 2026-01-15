@@ -1,13 +1,14 @@
+'use client';
 
-"use client";
 import { Badge } from '@kit/ui/badge';
 
+import { Section } from '../section';
 import { CTA } from './cta';
 import { homeContent } from './data/home';
 
 export function Opportunities() {
   return (
-    <section className="bg-background">
+    <Section className="bg-background">
       <div className="space-y-3">
         <h2 className="text-2xl font-bold">Oportunidades pra você brilhar</h2>
         <p className="text-muted-foreground">
@@ -35,6 +36,6 @@ export function Opportunities() {
           </div>
         ))}
       </div>
-    </section>
+    </Section>
   );
 }
