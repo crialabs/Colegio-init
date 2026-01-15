@@ -8,7 +8,6 @@ import { Opportunities } from "../_components/home/opportunities";
 import { WhyUs } from "../_components/home/why-us";
 import { PageBody } from "@kit/ui/page";
 import { SitePageHeader } from "../_components/site-page-header";
-import AreasFormacao from "../_components/home/areas";
 
 export default function HomePage() {
     return (
@@ -20,8 +19,6 @@ export default function HomePage() {
             <Financing />
             <HighlightCourses />
             <Metrics />
-            
-
 
         </PageBody>
     </div>
