@@ -5,17 +5,12 @@ import { useEffect, useState } from 'react';
 import { Section } from '../section';
 import { CTA } from './cta';
 import { homeContent } from './data/home';
+const c = homeContent.metrics;
+
 
 export function Metrics() {
-    const [mounted, setMounted] = useState(false);
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-  if (!mounted) return null;
-
-  const c = homeContent.metrics;
   return (
-    <Section className="bg-primary text-primary-foreground">
+    <section className="bg-primary text-primary-foreground">
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {c.items.map((m) => (
           <div key={m.label} className="rounded-xl bg-white/10 p-6 text-center">
@@ -31,6 +26,6 @@ export function Metrics() {
           className="bg-primary hover:bg-primary/90"
         />
       </div>
-    </Section>
+    </section>
   );
 }

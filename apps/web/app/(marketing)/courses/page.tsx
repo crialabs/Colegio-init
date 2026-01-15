@@ -160,18 +160,9 @@ export default function CursosPage() {
               role="list"
             >
               {cursosFiltrados.map((curso) => (
-                <Link
-                  key={curso.id}
-                  href={`/cursos/${curso.slug}`}
-                  className="group"
-                  role="listitem"
-                >
-                  <Card className="h-full cursor-pointer overflow-hidden transition-shadow hover:shadow-lg">
-                    <div
-                      className="relative h-40 bg-muted"
-                      role="img"
-                      aria-label={`Imagem do curso ${curso.titulo}`}
-                    />
+                <Link key={curso.id} href={`/courses/${curso.slug}`}>
+                  <Card className="h-full overflow-hidden hover:shadow-lg transition-shadow cursor-pointer">
+                    <div className="relative h-40 bg-muted" />
 
                     <CardHeader className="pb-3">
                       <div className="mb-2 flex items-start justify-between gap-2">

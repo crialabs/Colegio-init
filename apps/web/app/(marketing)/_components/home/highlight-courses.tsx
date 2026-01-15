@@ -1,22 +1,13 @@
-'use client';
+"use client";
 
-import { useEffect, useState } from 'react';
-
-import { Badge } from '@kit/ui/badge';
-
-import { Section } from '../section';
 import { CTA } from './cta';
 import { homeContent } from './data/home';
 
 export function HighlightCourses() {
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-  if (!mounted) return null;
 
   return (
-    <Section className="bg-primary text-primary-foreground">
+    // 2. Use the standard HTML <section> tag instead of the icon component.
+    <section className="bg-primary text-primary-foreground p-7">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h2 className="text-2xl font-bold">
           Explore nossos cursos em destaque
@@ -40,7 +31,10 @@ export function HighlightCourses() {
           >
             <div className="flex items-center justify-between">
               <h3 className="text-lg font-semibold">{course.title}</h3>
-              <Badge>{course.modality}</Badge>
+              {/* 3. Replace the Badge icon component with a <span> tag */}
+              <span className="inline-flex items-center rounded-full border border-current px-2.5 py-0.5 text-xs font-semibold transition-colors">
+                {course.modality}
+              </span>
             </div>
             <ul className="text-muted-foreground mt-3 flex flex-wrap gap-2 text-xs">
               {course.tags.map((t) => (
@@ -69,9 +63,9 @@ export function HighlightCourses() {
           href={homeContent.moreCoursesHref}
           label="Explore mais cursos"
           variant="outline"
-          className="text-primary-foreground border-white/40 hover:bg-white/10"
+          className="bg-secondary text-secondary-foreground p-6"
         />
       </div>
-    </Section>
+    </section>
   );
 }

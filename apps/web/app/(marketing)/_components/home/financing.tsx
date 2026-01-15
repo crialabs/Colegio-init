@@ -1,10 +1,9 @@
-'use client';
+"use client";
 
-import { useEffect, useState } from 'react';
-
-import { Section } from '../section';
-import { CTA } from './cta';
-import { homeContent } from './data/home';
+import { homeContent } from "./data/home"
+import { CTA } from "./cta"
+import { useState, useEffect } from "react";
+import Link from "next/link";
 
 export function Financing() {
     const [mounted, setMounted] = useState(false);
@@ -15,7 +14,7 @@ export function Financing() {
 
   const c = homeContent.financing
   return (
-    <Section className="bg-background">
+    <section className="bg-background">
       <div className="mx-auto max-w-2xl text-center">
         <h2 className="text-2xl font-bold">{c.title}</h2>
         <p className="mt-2 text-muted-foreground">{c.subtitle}</p>
@@ -29,12 +28,12 @@ export function Financing() {
           <div key={card.title} className="rounded-xl border bg-card p-5 shadow-sm">
             <h3 className="text-lg font-semibold">{card.title}</h3>
             <p className="mt-2 text-sm text-muted-foreground">{card.description}</p>
-            <a href={card.href} className="mt-3 inline-block text-sm text-primary underline">
+            <Link href={card.href} className="mt-3 inline-block text-sm text-primary underline">
               {card.linkLabel}
-            </a>
+            </Link>
           </div>
         ))}
       </div>
-    </Section>
+    </section>
   )
 }

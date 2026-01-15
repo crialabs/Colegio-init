@@ -1,6 +1,7 @@
 'use client';
 
-import Link from 'next/link';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@kit/ui/tabs"
+import Link from "next/link"
 
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@kit/ui/tabs';
 
@@ -94,14 +95,17 @@ export default function AreasFormacao() {
                     href={curso.href}
                     className="group rounded-lg border bg-card p-6 transition hover:shadow-lg"
                   >
-                    <h3 className="mb-3 text-xl font-bold">{curso.titulo}</h3>
-                    <p className="mb-4 text-muted-foreground">
-                      {curso.descricao}
-                    </p>
-                    <span className="font-semibold text-primary group-hover:underline">
+                    <h3 className="text-xl font-bold text-charcoal-900 mb-3">
+                      {curso.titulo}
+                    </h3>
+                    <p className="text-charcoal-600 mb-4">{curso.descricao}</p>
+                    <Link
+                      href="#"
+                      className="text-primary-500 font-semibold hover:text-primary-600"
+                    >
                       Saiba mais →
-                    </span>
-                  </Link>
+                    </Link>
+                  </div>
                 ))}
               </div>
             </TabsContent>

@@ -1,24 +1,14 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { Play } from "lucide-react"
 
-import Image from 'next/image';
+import { homeContent } from "./data/home"
 
-import { Play } from 'lucide-react';
-
-import { Section } from '../section';
-import { homeContent } from './data/home';
 
 export function WhyUs() {
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-  if (!mounted) return null;
-
-  const c = homeContent.whyUs
+  const c = homeContent.whyUs;
   return (
-    <Section className="bg-background">
+    <section className="bg-background py-16 sm:py-24">
       <div className="mx-auto max-w-2xl text-center">
         <h2 className="text-2xl font-bold">{c.title}</h2>
         <p className="mt-2 text-muted-foreground">{c.subtitle}</p>
@@ -61,6 +51,6 @@ export function WhyUs() {
           </a>
         ))}
       </div>
-    </Section>
+    </section>
   )
 }

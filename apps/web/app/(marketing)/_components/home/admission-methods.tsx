@@ -1,39 +1,30 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+// 1. Rename the imported Section to SectionIcon or something similar.
+import { ChevronRight} from "lucide-react"; 
+import Link from "next/link";
+import { CTA } from "./cta";
+import { homeContent } from "./data/home";
 
-import Link from 'next/link';
-
-import { ChevronRight } from 'lucide-react';
-
-import { Section } from '../section';
-import { CTA } from './cta';
-import { homeContent } from './data/home';
+const c = homeContent.admissions;
 
 export function AdmissionMethods() {
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-  if (!mounted) return null;
-
-  const c = homeContent.admissions;
   return (
-    <Section className="bg-[#0f3b87] text-white">
-      <div
-        id="formas"
-        className="flex flex-wrap items-center justify-between gap-4"
-      >
+    // 2. Use the standard HTML <section> tag instead of the icon component
+    <div className={'container mx-auto bg-blue-900 p-7'}>
+        <div
+          className={'flex flex-col space-y-2 xl:space-y-2 2xl:space-y-12'}
+        >
         <div>
           <h2 className="text-2xl font-bold">{c.title}</h2>
-          <p className="mt-1 text-white/80">{c.subtitle}</p>
+          <p className="mt-1 text-secondary">{c.subtitle}</p>
         </div>
         <CTA
           href={c.cta.href}
           label={c.cta.label}
           className="bg-red-600 hover:bg-red-600/90"
         />
-      </div>                                                                               
+      </div>
 
       <div className="mt-6 divide-y divide-white/15 rounded-xl border border-white/15 bg-white/5">
         {c.methods.map((m) => (
@@ -50,6 +41,6 @@ export function AdmissionMethods() {
           </Link>
         ))}
       </div>
-    </Section>
+    </div>
   );
 }
