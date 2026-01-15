@@ -1,6 +1,8 @@
-"use client";
-import { Section } from 'lucide-react';
+'use client';
 
+import { useEffect, useState } from 'react';
+
+import { Section } from '../section';
 import { CTA } from './cta';
 import { homeContent } from './data/home';
 const c = homeContent.metrics;

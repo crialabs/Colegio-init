@@ -1,4 +1,4 @@
-"use client";
+'use client';
 
 // 1. Rename the imported Section to SectionIcon or something similar.
 import { ChevronRight} from "lucide-react"; 
