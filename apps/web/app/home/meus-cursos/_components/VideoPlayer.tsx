@@ -14,7 +14,7 @@ interface VideoPlayerProps {
 export function VideoPlayer({ videoUrl, titulo, onComplete }: VideoPlayerProps) {
   const [isPlaying, setIsPlaying] = useState(false)
   const [progress, setProgress] = useState(0)
-  const [volume, setVolume] = useState()
+  const [volume, setVolume] = useState([100])
   const [isFullscreen, setIsFullscreen] = useState(false)
 
   return (
