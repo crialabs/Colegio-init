@@ -41,6 +41,6 @@ export function AdmissionMethods() {
           </Link>
         ))}
       </div>
-    </div>
+    </section>
   );
 }
