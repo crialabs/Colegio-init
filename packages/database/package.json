@@ -54,7 +54,7 @@
     "@neondatabase/serverless": "^1.0.2",
     "argon2": "^0.44.0",
     "dotenv": "^17.2.3",
-    "drizzle-orm": "^0.44.7",
+    "drizzle-orm": "^0.45.2",
     "drizzle-zod": "^0.8.3",
     "postgres": "^3.4.7",
     "zennv": "^0.1.1",
